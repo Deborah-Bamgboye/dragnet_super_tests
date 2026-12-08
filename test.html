@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Active Test — Dragnet Super Tests</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DRAGNET</span>
+        <span id="testTitleHeader">Super Test</span>
+      </a>
+      <div id="timerDisplay" class="timer-pill">50:00</div>
+    </div>
+  </header>
+
+  <main class="container container-narrow">
+    <div id="sectionBanner" class="section-banner hidden"></div>
+
+    <section id="runnerCard" class="runner-card">
+      <div class="progress-row">
+        <span id="questionCounter">Question 1</span>
+        <span id="currentSectionLabel">Verbal Reasoning</span>
+      </div>
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+      </div>
+
+      <div id="stimulusArea"></div>
+      <p id="questionText" class="question-text"></p>
+      <div id="optionsList" class="options-list"></div>
+
+      <div class="runner-footer">
+        <span class="stat-sub">Sequential mode: answers lock once you proceed.</span>
+        <button id="nextBtn" class="btn btn-primary" disabled>Next Question</button>
+      </div>
+    </section>
+
+    <section id="resultCard" class="runner-card hidden"></section>
+  </main>
+
+  <script type="module" src="test.js"></script>
+</body>
+</html>

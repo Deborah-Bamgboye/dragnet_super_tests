@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stats & Progress — Dragnet Super Tests</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">DRAGNET</span>
+        <span>Super Tests Suite</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">25 Super Tests</a>
+        <a href="stats.html" class="nav-link active">Stats & Progress</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <div>
+        <h1>Performance Stats</h1>
+        <p>Track section averages, total questions answered, and best scores per test.</p>
+      </div>
+      <button id="resetStatsBtn" class="btn btn-danger">Reset Progress</button>
+    </div>
+
+    <section class="summary-grid" id="statsSummary"></section>
+
+    <section class="panel">
+      <h2>Average Percentage Score by Section</h2>
+      <div class="section-bars" id="sectionBars"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Best Score per Super Test (1 – 25)</h2>
+      <div style="overflow-x:auto;">
+        <table class="data-table" id="bestScoresTable">
+          <thead>
+            <tr>
+              <th>Test</th>
+              <th>Status</th>
+              <th>Attempts</th>
+              <th>Best Raw Score</th>
+              <th>Best Percentage</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Recent Attempts</h2>
+      <div style="overflow-x:auto;">
+        <table class="data-table" id="recentAttemptsTable">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Test</th>
+              <th>Answered</th>
+              <th>Score</th>
+              <th>Submission</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="stats.js"></script>
+</body>
+</html>
